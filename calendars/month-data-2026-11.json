@@ -1,0 +1,1286 @@
+[
+  {
+    "date": "2026-11-01",
+    "dow": "Sun",
+    "roshChodesh": false,
+    "shacharis": [
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm",
+          "12:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:34pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:44pm",
+      "candleLighting": "4:26pm",
+      "plag": "3:39pm",
+      "shemaGRA": "8:58am",
+      "rabbeinuTam": "5:56pm"
+    }
+  },
+  {
+    "date": "2026-11-02",
+    "dow": "Mon",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:33pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:43pm",
+      "candleLighting": "4:25pm",
+      "plag": "3:38pm",
+      "shemaGRA": "8:59am",
+      "rabbeinuTam": "5:55pm"
+    }
+  },
+  {
+    "date": "2026-11-03",
+    "dow": "Tue",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:32pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:42pm",
+      "candleLighting": "4:24pm",
+      "plag": "3:37pm",
+      "shemaGRA": "9:00am",
+      "rabbeinuTam": "5:54pm"
+    }
+  },
+  {
+    "date": "2026-11-04",
+    "dow": "Wed",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:30pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:40pm",
+      "candleLighting": "4:22pm",
+      "plag": "3:36pm",
+      "shemaGRA": "9:00am",
+      "rabbeinuTam": "5:52pm"
+    }
+  },
+  {
+    "date": "2026-11-05",
+    "dow": "Thu",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:29pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:39pm",
+      "candleLighting": "4:21pm",
+      "plag": "3:36pm",
+      "shemaGRA": "9:01am",
+      "rabbeinuTam": "5:51pm"
+    }
+  },
+  {
+    "date": "2026-11-06",
+    "dow": "Fri",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:28pm"
+        ]
+      }
+    ],
+    "maariv": [],
+    "zmanim": {
+      "shkia": "4:38pm",
+      "candleLighting": "4:18pm",
+      "plag": "3:35pm",
+      "shemaGRA": "9:01am",
+      "rabbeinuTam": "5:50pm"
+    }
+  },
+  {
+    "date": "2026-11-07",
+    "dow": "Sha",
+    "roshChodesh": false,
+    "shacharis": [
+      "9:00am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:17pm"
+        ]
+      },
+      {
+        "label": "Dor L'Dor",
+        "times": [
+          "6:20pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "5:27pm",
+          "5:37pm"
+        ]
+      },
+      {
+        "label": "Rabeinu Tam",
+        "times": [
+          "5:50pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:37pm",
+      "candleLighting": "4:19pm",
+      "plag": "3:34pm",
+      "shemaGRA": "9:02am",
+      "rabbeinuTam": "5:49pm"
+    }
+  },
+  {
+    "date": "2026-11-08",
+    "dow": "Sun",
+    "roshChodesh": false,
+    "shacharis": [
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm",
+          "12:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:26pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:36pm",
+      "candleLighting": "4:18pm",
+      "plag": "3:33pm",
+      "shemaGRA": "9:03am",
+      "rabbeinuTam": "5:48pm"
+    }
+  },
+  {
+    "date": "2026-11-09",
+    "dow": "Mon",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:25pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:35pm",
+      "candleLighting": "4:17pm",
+      "plag": "3:32pm",
+      "shemaGRA": "9:03am",
+      "rabbeinuTam": "5:47pm"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "dow": "Tue",
+    "roshChodesh": true,
+    "shacharis": [
+      "6:35am",
+      "7:05am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:24pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:34pm",
+      "candleLighting": "4:16pm",
+      "plag": "3:31pm",
+      "shemaGRA": "9:04am",
+      "rabbeinuTam": "5:46pm"
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "dow": "Wed",
+    "roshChodesh": true,
+    "shacharis": [
+      "6:35am",
+      "7:05am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "12:30pm",
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:23pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:33pm",
+      "candleLighting": "4:15pm",
+      "plag": "3:31pm",
+      "shemaGRA": "9:05am",
+      "rabbeinuTam": "5:45pm"
+    }
+  },
+  {
+    "date": "2026-11-12",
+    "dow": "Thu",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:22pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:32pm",
+      "candleLighting": "4:14pm",
+      "plag": "3:30pm",
+      "shemaGRA": "9:05am",
+      "rabbeinuTam": "5:44pm"
+    }
+  },
+  {
+    "date": "2026-11-13",
+    "dow": "Fri",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:21pm"
+        ]
+      }
+    ],
+    "maariv": [],
+    "zmanim": {
+      "shkia": "4:31pm",
+      "candleLighting": "4:11pm",
+      "plag": "3:29pm",
+      "shemaGRA": "9:06am",
+      "rabbeinuTam": "5:43pm"
+    }
+  },
+  {
+    "date": "2026-11-14",
+    "dow": "Sha",
+    "roshChodesh": false,
+    "shacharis": [
+      "9:00am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:10pm"
+        ]
+      },
+      {
+        "label": "Dor L'Dor",
+        "times": [
+          "6:13pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "5:20pm",
+          "5:30pm"
+        ]
+      },
+      {
+        "label": "Rabeinu Tam",
+        "times": [
+          "5:43pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:30pm",
+      "candleLighting": "4:12pm",
+      "plag": "3:28pm",
+      "shemaGRA": "9:07am",
+      "rabbeinuTam": "5:42pm"
+    }
+  },
+  {
+    "date": "2026-11-15",
+    "dow": "Sun",
+    "roshChodesh": false,
+    "shacharis": [
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm",
+          "12:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:19pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:29pm",
+      "candleLighting": "4:11pm",
+      "plag": "3:28pm",
+      "shemaGRA": "9:07am",
+      "rabbeinuTam": "5:41pm"
+    }
+  },
+  {
+    "date": "2026-11-16",
+    "dow": "Mon",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:18pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:28pm",
+      "candleLighting": "4:10pm",
+      "plag": "3:27pm",
+      "shemaGRA": "9:08am",
+      "rabbeinuTam": "5:40pm"
+    }
+  },
+  {
+    "date": "2026-11-17",
+    "dow": "Tue",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:17pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:27pm",
+      "candleLighting": "4:09pm",
+      "plag": "3:27pm",
+      "shemaGRA": "9:09am",
+      "rabbeinuTam": "5:39pm"
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "dow": "Wed",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:17pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:27pm",
+      "candleLighting": "4:09pm",
+      "plag": "3:26pm",
+      "shemaGRA": "9:10am",
+      "rabbeinuTam": "5:39pm"
+    }
+  },
+  {
+    "date": "2026-11-19",
+    "dow": "Thu",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:16pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:26pm",
+      "candleLighting": "4:08pm",
+      "plag": "3:25pm",
+      "shemaGRA": "9:10am",
+      "rabbeinuTam": "5:38pm"
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "dow": "Fri",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:15pm"
+        ]
+      }
+    ],
+    "maariv": [],
+    "zmanim": {
+      "shkia": "4:25pm",
+      "candleLighting": "4:05pm",
+      "plag": "3:25pm",
+      "shemaGRA": "9:11am",
+      "rabbeinuTam": "5:37pm"
+    }
+  },
+  {
+    "date": "2026-11-21",
+    "dow": "Sha",
+    "roshChodesh": false,
+    "shacharis": [
+      "9:00am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:05pm"
+        ]
+      },
+      {
+        "label": "Dor L'Dor",
+        "times": [
+          "6:08pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "5:15pm",
+          "5:25pm"
+        ]
+      },
+      {
+        "label": "Rabeinu Tam",
+        "times": [
+          "5:38pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:24pm",
+      "candleLighting": "4:06pm",
+      "plag": "3:24pm",
+      "shemaGRA": "9:12am",
+      "rabbeinuTam": "5:36pm"
+    }
+  },
+  {
+    "date": "2026-11-22",
+    "dow": "Sun",
+    "roshChodesh": false,
+    "shacharis": [
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm",
+          "12:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:14pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:24pm",
+      "candleLighting": "4:06pm",
+      "plag": "3:24pm",
+      "shemaGRA": "9:13am",
+      "rabbeinuTam": "5:36pm"
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "dow": "Mon",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:13pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:23pm",
+      "candleLighting": "4:05pm",
+      "plag": "3:24pm",
+      "shemaGRA": "9:13am",
+      "rabbeinuTam": "5:35pm"
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "dow": "Tue",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:13pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:23pm",
+      "candleLighting": "4:05pm",
+      "plag": "3:23pm",
+      "shemaGRA": "9:14am",
+      "rabbeinuTam": "5:35pm"
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "dow": "Wed",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:12pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:22pm",
+      "candleLighting": "4:04pm",
+      "plag": "3:23pm",
+      "shemaGRA": "9:15am",
+      "rabbeinuTam": "5:34pm"
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "dow": "Thu",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "12:30pm",
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:12pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:22pm",
+      "candleLighting": "4:04pm",
+      "plag": "3:22pm",
+      "shemaGRA": "9:15am",
+      "rabbeinuTam": "5:34pm"
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "dow": "Fri",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:11pm"
+        ]
+      }
+    ],
+    "maariv": [],
+    "zmanim": {
+      "shkia": "4:21pm",
+      "candleLighting": "4:01pm",
+      "plag": "3:22pm",
+      "shemaGRA": "9:16am",
+      "rabbeinuTam": "5:33pm"
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "dow": "Sha",
+    "roshChodesh": false,
+    "shacharis": [
+      "9:00am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "4:01pm"
+        ]
+      },
+      {
+        "label": "Dor L'Dor",
+        "times": [
+          "6:04pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "5:11pm",
+          "5:21pm"
+        ]
+      },
+      {
+        "label": "Rabeinu Tam",
+        "times": [
+          "5:34pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:21pm",
+      "candleLighting": "4:03pm",
+      "plag": "3:22pm",
+      "shemaGRA": "9:17am",
+      "rabbeinuTam": "5:33pm"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "dow": "Sun",
+    "roshChodesh": false,
+    "shacharis": [
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm",
+          "12:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:10pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:20pm",
+      "candleLighting": "4:02pm",
+      "plag": "3:22pm",
+      "shemaGRA": "9:18am",
+      "rabbeinuTam": "5:32pm"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "dow": "Mon",
+    "roshChodesh": false,
+    "shacharis": [
+      "6:45am",
+      "7:15am",
+      "7:45am",
+      "8:15am",
+      "8:45am",
+      "9:15am"
+    ],
+    "mincha": [
+      {
+        "label": "Mincha",
+        "times": [
+          "1:30pm"
+        ]
+      },
+      {
+        "label": "Mincha/Maariv",
+        "times": [
+          "4:10pm"
+        ]
+      }
+    ],
+    "maariv": [
+      {
+        "label": "Maariv",
+        "times": [
+          "8:00pm",
+          "8:30pm",
+          "9:00pm",
+          "9:30pm"
+        ]
+      }
+    ],
+    "zmanim": {
+      "shkia": "4:20pm",
+      "candleLighting": "4:02pm",
+      "plag": "3:21pm",
+      "shemaGRA": "9:18am",
+      "rabbeinuTam": "5:32pm"
+    }
+  }
+]
